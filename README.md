@@ -1,5 +1,7 @@
 # claude-hook-kit
 
+Claude Hook Kit gives Claude Code users thirteen per-project hooks that guard against stalls, drift and unsupported claims. [A Fork Commons project](https://forkcommons.org/projects/claude-hook-kit.html).
+
 Manual: [docs/MANUAL.md](docs/MANUAL.md) · Landing page: [docs/index.html](docs/index.html)
 
 Thirteen Claude Code hooks, made per-project: six ported from the hooks Scott ran before the kit, plus `double-check` (added Oct 14, 2026), the two agent-build gates `read-ledger-gate` and `measure-gate` (added Oct 15, 2026), and four ports from the wider guardrail family, `citation-gate`, `sprint-gate`, `command-gate` and `ran-before-done` (added Oct 17, 2026). `node doctor.mjs` checks that the install is live.
